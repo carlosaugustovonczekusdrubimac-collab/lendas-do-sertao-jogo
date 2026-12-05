@@ -1,0 +1,10 @@
+{
+  "name": "lendas-do-sertao",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lendas do Sertão: jogo 3D multiplayer no navegador",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "ws": "^8.18.0" }
+}
